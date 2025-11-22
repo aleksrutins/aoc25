@@ -1,0 +1,4 @@
+[{<<"puzzerl">>,
+  {git,"https://github.com/aleksrutins/puzzerl",
+       {ref,"9dd71e1d70d7e6e933d4484870bcb7f2322ad603"}},
+  0}].
